@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+extension/
+dist/
+content.js
+
+# Packaged extension / signing
+*.crx
+*.pem
+*.zip
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# TypeScript / tooling
+*.tsbuildinfo
+
+# Local overrides
+*.local
